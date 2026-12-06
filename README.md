@@ -1,5 +1,7 @@
 # Via Escola
 
+**[Abrir o site Via Escola](https://basrodrigues07.github.io/Via-Escola/)**
+
 O Via Escola é um site independente feito inteiramente para **estudos particulares**. Ele reúne em um só lugar aulas, placas de trânsito e exercícios para organizar a preparação individual para a prova teórica da primeira habilitação.
 
 ## Como estudar
